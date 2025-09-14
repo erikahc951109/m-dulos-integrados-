@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pluma Libre - Acrósticos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pluma Libre ✍️</h1>
+    <p>Generador de acrósticos</p>
+    <input type="text" id="word" placeholder="Escribe una palabra">
+    <textarea id="chars" placeholder="Escribe características, una por línea"></textarea>
+    <button onclick="generateAcrostic()">Generar Acróstico</button>
+    <div id="result"></div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
